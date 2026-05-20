@@ -1,0 +1,47 @@
+# Build output
+build/
+build_*/
+out/
+*.o
+*.obj
+*.exe
+*.lib
+*.dll
+*.pdb
+*.ilk
+*.exp
+
+# CMake artifacts (in case someone runs cmake outside build/)
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.sln
+*.vcxproj*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors / OS
+.vs/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local tooling
+.claude/
+
+# Trained model artifacts (keep model.bin out of git — it's binary and regeneratable)
+*.bin
+data/
+
+# Training/bench logs
+train.log
+bench.log
+
+# Generated PGM samples (regenerate via scripts/idx_to_pgm)
+samples/
